@@ -26,3 +26,12 @@ The check fails for absent, unexpected, or modified TSVs. The `.gitattributes` f
 ## Interpretation
 
 The source data are NCBI-reported genomic annotations and archival metadata, not an independently sampled epidemiological population or validated antimicrobial susceptibility phenotypes. The cohort is a fixed selected archive and should not be interpreted as the global or national prevalence of phenotypic AMR. The archived files are attributed to NCBI Pathogen Detection and their original data submitters. Consult NCBI's source documentation for interpretation.
+
+## Publication reproducibility package (v1.0.0)
+
+The validated [complete publication package](publication/ab-83-cluster-v1.0.0/AB_83_Cluster_Publication_Reproducibility.zip) includes the original inputs, full-profile and marker analysis scripts, complete aggregate outputs, figure sources, instructions and validation records.
+
+- Version: `ab-83-cluster-v1.0.0`.
+- [Release notes](publication/ab-83-cluster-v1.0.0/RELEASE_NOTES.md).
+- [ZIP SHA-256 checksum](publication/ab-83-cluster-v1.0.0/SHA256SUMS): `a4343840bdacee06a2cc18cf266467703099f7910e0d7a1205b4edcfbe07b6b7`.
+- The embedded 83 source files and 36 aggregate output checksums were independently reverified before public deposition. Original archive bytes are preserved.
